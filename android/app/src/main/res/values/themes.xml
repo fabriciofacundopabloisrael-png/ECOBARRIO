@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EcoBarrioJLO" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#12181B</item>
+        <item name="android:windowBackground">#12181B</item>
+    </style>
+</resources>
